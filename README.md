@@ -1,5 +1,5 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-checked-blue)](https://www.virustotal.com/gui/file/5c1b3e618ab85ae62b9774a62fa03ff475b75de38eb66e76df070e5292d3c86e?nocache=1)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-checked-blue)](https://www.virustotal.com/gui/file/9eddcdbd5e2e1fb1e107ee3f4d3ec3e2b90631157cf44ee4aa0e1f761b5bb33c?nocache=1)
 
 # Minecraft Dungeons II — Bản Việt hoá cộng đồng
 
