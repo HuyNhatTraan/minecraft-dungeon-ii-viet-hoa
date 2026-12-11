@@ -1,9 +1,9 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-checked-blue)](https://www.virustotal.com/gui/file/9eddcdbd5e2e1fb1e107ee3f4d3ec3e2b90631157cf44ee4aa0e1f761b5bb33c?nocache=1)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-checked-blue)](https://www.virustotal.com/gui/file/38d3ab88b8b12354181f9da687e25fa6924c4f0e7df67a314b73c1d2b827ea4e?nocache=1)
 
 # Minecraft Dungeons II — Bản Việt hoá cộng đồng
 
-Bản dịch tiếng Việt cho **Minecraft Dungeons II (PC, bản 1.1.3.0)**, kèm launcher WebView đóng gói thành một file exe duy nhất.
+Bản dịch tiếng Việt cho **Minecraft Dungeons II (PC, bản 1.2.2.0)**, kèm launcher cho mn dễ sử dụng.
 
 > Made by **HuyNhatTran** via Discord <3
 
